@@ -1,0 +1,16 @@
+{
+    "name": "va-sample-nodejs",
+    "version": "0.1.0",
+    "description": "Minimal Node.js sample application for Valtunox deployments.",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "dependencies": {
+        "express": "^4.19.2"
+    },
+    "license": "MIT"
+}
