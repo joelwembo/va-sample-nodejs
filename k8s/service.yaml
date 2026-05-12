@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: va-sample-nodejs
+  namespace: va-sample-nodejs
+spec:
+  type: LoadBalancer
+  selector:
+    app: va-sample-nodejs
+  ports:
+    - name: http
+      port: 80
+      targetPort: 3000
+      protocol: TCP
